@@ -37,8 +37,8 @@ document.addEventListener('DOMContentLoaded', () => {
       .from('.hero-sub', { y: 20, opacity: 0, duration: 0.6, ease: 'power3.out' }, '-=0.4')
       .from('.reg-lookup', { y: 20, opacity: 0, duration: 0.6, ease: 'power3.out' }, '-=0.3')
       .from('.hero-meta-item', { y: 15, opacity: 0, duration: 0.5, stagger: 0.1, ease: 'power3.out' }, '-=0.2')
-      .from('.hero-card', { x: 60, opacity: 0, duration: 1, ease: 'power3.out' }, '-=0.8')
-      .from('.hero-float', { y: 20, opacity: 0, duration: 0.6, stagger: 0.15, ease: 'power3.out' }, '-=0.6');
+      .from('.hero-showcase-img', { x: 60, opacity: 0, duration: 1, ease: 'power3.out' }, '-=0.8')
+      .from('.hero-info-card', { y: 30, opacity: 0, duration: 0.6, stagger: 0.2, ease: 'power3.out' }, '-=0.4');
   }
 
   // Page hero
@@ -292,11 +292,11 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // Smooth parallax on hero card
-  const heroCard = document.querySelector('.hero-card');
-  if (heroCard) {
-    gsap.to(heroCard, {
-      y: -40,
+  // Smooth parallax on hero showcase
+  const heroShowcase = document.querySelector('.hero-car-showcase');
+  if (heroShowcase) {
+    gsap.to(heroShowcase, {
+      y: -30,
       scrollTrigger: {
         trigger: '.hero',
         start: 'top top',
