@@ -2,6 +2,25 @@ document.addEventListener('DOMContentLoaded', () => {
 
   gsap.registerPlugin(ScrollTrigger);
 
+  // Preloader
+  const preloader = document.getElementById('preloader');
+  if (preloader) {
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        preloader.classList.add('loaded');
+        setTimeout(() => {
+          preloader.style.display = 'none';
+        }, 600);
+      }, 2000);
+    });
+    setTimeout(() => {
+      preloader.classList.add('loaded');
+      setTimeout(() => {
+        preloader.style.display = 'none';
+      }, 600);
+    }, 4000);
+  }
+
   // Header scroll
   const header = document.querySelector('.site-header');
   if (header) {
@@ -138,6 +157,37 @@ document.addEventListener('DOMContentLoaded', () => {
       scrollTrigger: {
         trigger: '.steps-row',
         start: 'top 80%'
+      }
+    });
+  }
+
+  // Why Choose section
+  const whyChoosePoints = document.querySelectorAll('.why-choose-point');
+  if (whyChoosePoints.length) {
+    gsap.from(whyChoosePoints, {
+      x: -30,
+      opacity: 0,
+      duration: 0.6,
+      stagger: 0.15,
+      ease: 'power3.out',
+      scrollTrigger: {
+        trigger: '.why-choose-points',
+        start: 'top 80%'
+      }
+    });
+  }
+
+  const whyChooseStats = document.querySelectorAll('.why-choose-stat');
+  if (whyChooseStats.length) {
+    gsap.from(whyChooseStats, {
+      y: 30,
+      opacity: 0,
+      duration: 0.6,
+      stagger: 0.12,
+      ease: 'power3.out',
+      scrollTrigger: {
+        trigger: '.why-choose-stats',
+        start: 'top 85%'
       }
     });
   }
