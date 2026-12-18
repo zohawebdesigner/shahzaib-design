@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotorInspect — UK Vehicle History Reports</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <nav class="nav-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">MI</span>
+        MotorInspect
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="index.html#inspection">Reports</a>
+        <a href="pages/financing.html">Financing</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/contact.html">Contact</a>
+        <span class="nav-contact">020 7946 0321</span>
+        <a href="index.html#home" class="nav-cta">Check a vehicle</a>
+      </div>
+      <button class="nav-toggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+    <div class="nav-overlay"></div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span></span>UK Vehicle History
+          </div>
+          <h1>Know the record before you buy the car.</h1>
+          <p class="hero-sub">MotorInspect turns a UK registration into one report for private buyers and independent dealers: identity, mileage, MOT, finance, theft and write-off markers.</p>
+
+          <div class="reg-lookup">
+            <div class="reg-input-wrap">
+              <label>UK Registration</label>
+              <input type="text" placeholder="AB12 CDE" maxlength="8">
+            </div>
+            <button type="button">Check vehicle</button>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <strong>£28 once</strong>
+              No subscription
+            </div>
+            <div class="hero-meta-item">
+              <strong>PDF by email</strong>
+              About 45 minutes
+            </div>
+            <div class="hero-meta-item">
+              <strong>All UK marques</strong>
+              Current &amp; historic
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-img">
+              <svg class="hero-car-silhouette" viewBox="0 0 400 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M50 130 Q60 90 100 80 L150 60 Q200 40 260 60 L320 80 Q360 90 370 130" stroke="rgba(46,204,135,0.4)" stroke-width="2" fill="none"/>
+                <ellipse cx="120" cy="140" rx="25" ry="25" stroke="rgba(46,204,135,0.3)" stroke-width="2" fill="none"/>
+                <ellipse cx="300" cy="140" rx="25" ry="25" stroke="rgba(46,204,135,0.3)" stroke-width="2" fill="none"/>
+                <line x1="30" y1="130" x2="390" y2="130" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+              </svg>
+            </div>
+            <div class="hero-card-body">
+              <div class="hero-card-row">
+                <span class="hero-card-label">Registration</span>
+                <span class="hero-card-value">AB12 CDE</span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">MOT status</span>
+                <span class="hero-card-badge">
+                  <svg width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#2ecc87"/></svg>
+                  Valid
+                </span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">Finance</span>
+                <span class="hero-card-badge">
+                  <svg width="10" height="10" viewBox="0 0 10 10"><circle cx="5" cy="5" r="5" fill="#2ecc87"/></svg>
+                  Clear
+                </span>
+              </div>
+              <div class="hero-card-row">
+                <span class="hero-card-label">Write-off</span>
+                <span class="hero-card-value">No record</span>
+              </div>
+              <div class="hero-stats-row">
+                <div class="hero-stat-pill">
+                  <div class="num">42,318</div>
+                  <div class="lbl">Mileage</div>
+                </div>
+                <div class="hero-stat-pill">
+                  <div class="num">2019</div>
+                  <div class="lbl">Year</div>
+                </div>
+                <div class="hero-stat-pill">
+                  <div class="num">3</div>
+                  <div class="lbl">Keepers</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-float hero-float--1">
+            <strong style="color:var(--accent)">12,400+</strong> checks this month
+          </div>
+          <div class="hero-float hero-float--2">
+            Trusted by UK dealers
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COVERAGE -->
+  <section class="coverage" id="inspection">
+    <div class="container">
+      <div class="coverage-header reveal">
+        <div class="section-label">Coverage</div>
+        <h2>What a careful buyer actually needs on paper.</h2>
+        <p>This report is a structured history, not a raw data dump. It is there so you can negotiate from the record rather than from the seller's word.</p>
+      </div>
+      <div class="coverage-grid">
+        <div class="coverage-card">
+          <div class="coverage-num">01</div>
+          <h3>Identity</h3>
+          <p>Make, model, colour, fuel and engine: checked against the registration.</p>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-num">02</div>
+          <h3>MOT history</h3>
+          <p>Tests, advisories and failures, chronologically, after points in the last full cycle.</p>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-num">03</div>
+          <h3>Mileage</h3>
+          <p>Recorded readings, scored at key patterns that suggest clocking.</p>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-num">04</div>
+          <h3>Finance and theft</h3>
+          <p>Outstanding finance records, national theft markers, and markers on transfer identity.</p>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-num">05</div>
+          <h3>Write-off status</h3>
+          <p>Insurance categories: a repair that exceeded a price from a liability standpoint.</p>
+        </div>
+        <div class="coverage-card">
+          <div class="coverage-num">06</div>
+          <h3>Keepers</h3>
+          <p>The keeper timeline shows how long the vehicle has been in someone's name: a quick turnover warrants more scrutiny.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIDE THE COMPLETE CHECK -->
+  <section class="document">
+    <div class="container">
+      <div class="document-grid">
+        <div class="document-content reveal-left">
+          <div class="section-label">The Document</div>
+          <h2>Built to be read at the viewing, not decoded afterwards.</h2>
+          <p>Private buyers use it before agreeing a price or signing. Independent dealers use it before they release stock or take a car in. The document puts the risk on the front pages and the supporting detail on the rest.</p>
+          <p>MotorInspect is an independent vehicle data service. We use official sources. We are not a part of, or affiliated with, DVLA or DVSA. A report reflects what those sources hold on the day of the check.</p>
+        </div>
+        <div class="doc-preview reveal-right">
+          <div class="doc-preview-header">
+            <div>
+              <div class="doc-preview-title">Inside the Complete Check</div>
+            </div>
+            <div class="doc-preview-price">£28 <small>Single report</small></div>
+          </div>
+          <div class="doc-preview-body">
+            <div class="document-list">
+              <div class="document-list-item">
+                <div class="doc-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>
+                <div>
+                  <h4>Identity and specification</h4>
+                  <p>Make, model, colour, fuel, engine and the keeper timeline.</p>
+                </div>
+              </div>
+              <div class="document-list-item">
+                <div class="doc-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>
+                <div>
+                  <h4>Mileage verification</h4>
+                  <p>Check recorded mileage readings for patterns that suggest clocking.</p>
+                </div>
+              </div>
+              <div class="document-list-item">
+                <div class="doc-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>
+                <div>
+                  <h4>Accident and write-off history</h4>
+                  <p>Insurance categories and write-off categories, flagged in plain language.</p>
+                </div>
+              </div>
+              <div class="document-list-item">
+                <div class="doc-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>
+                <div>
+                  <h4>Finance, theft and police markers</h4>
+                  <p>Outstanding finance, national theft records, and high-risk markers.</p>
+                </div>
+              </div>
+              <div class="document-list-item">
+                <div class="doc-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>
+                <div>
+                  <h4>MOT, tax and road-worthiness</h4>
+                  <p>Current status and the MOT history, including advisories.</p>
+                </div>
+              </div>
+              <div class="document-list-item">
+                <div class="doc-check"><svg viewBox="0 0 12 12"><polyline points="2 6 5 9 10 3"/></svg></div>
+                <div>
+                  <h4>A readable PDF</h4>
+                  <p>Colour-coded risk flags, plain summaries, delivered to your inbox within about 45 minutes.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works">
+    <div class="container">
+      <div class="how-header reveal">
+        <div>
+          <div class="section-label">How it works</div>
+          <h2>Four steps from plate to PDF.</h2>
+        </div>
+        <p>Current and historic UK registration formats are accepted. There is no account to create and no recurring charge.</p>
+      </div>
+      <div class="steps-row">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>Enter the plate</h3>
+          <p>Type the registration in the lookup. We format it for you.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>Sources are queried</h3>
+          <p>DVLA, DVSA, finance and industry records are pulled in real time.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>Pay once</h3>
+          <p>A single payment of £28. No subscription, no hidden fees.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">4</div>
+          <h3>Read the report</h3>
+          <p>The PDF is emailed to you, usually within about 45 minutes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CAR BRANDS -->
+  <section class="brands">
+    <div class="container">
+      <div class="brands-header">
+        <div class="section-label" style="color: var(--accent); justify-content: center;">UK Marques</div>
+        <h2>The same check, across the marques on British roads.</h2>
+        <p>These marks show the range of vehicles a registration check can cover. They are not client logos and they do not imply a partnership.</p>
+      </div>
+    </div>
+    <div class="brands-marquee-wrap">
+      <div class="brands-track" id="brandsTrack">
+        <!-- Row 1 -->
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="12" y1="2" x2="12" y2="22" stroke="currentColor" stroke-width="1.5"/><line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">BMW</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Mercedes</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M6 12 L12 6 L18 12 L12 18Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Audi</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M7 12h10M12 7v10" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Toyota</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M8 8l8 8M16 8l-8 8" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Nissan</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="8" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Ford</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 5v14" stroke="currentColor" stroke-width="1.5"/><path d="M7 8l5 4 5-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Honda</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></div>
+          <span class="brand-name">Vauxhall</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M4 12h16" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Volvo</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Peugeot</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M6 12c0-3.3 2.7-6 6-6" stroke="currentColor" stroke-width="1.5"/><path d="M18 12c0 3.3-2.7 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Volkswagen</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Land Rover</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><polygon points="12,2 22,8 22,16 12,22 2,16 2,8" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Renault</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M8 12a4 4 0 018 0" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Hyundai</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="12" y1="6" x2="12" y2="18" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Fiat</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M7 9h10M7 15h10" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Kia</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M2 12C2 6.48 6.48 2 12 2s10 4.48 10 10-4.48 10-10 10S2 17.52 2 12z" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 7v10" stroke="currentColor" stroke-width="2"/></svg></div>
+          <span class="brand-name">Mazda</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M4 12l8-8 8 8-8 8z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Suzuki</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 2C8 6 8 18 12 22" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 2C16 6 16 18 12 22" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Jaguar</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M12 2l10 10-10 10L2 12z" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">MINI</span>
+        </div>
+        <!-- Duplicate for seamless loop -->
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="12" y1="2" x2="12" y2="22" stroke="currentColor" stroke-width="1.5"/><line x1="2" y1="12" x2="22" y2="12" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">BMW</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="12" cy="12" r="5" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Mercedes</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M6 12 L12 6 L18 12 L12 18Z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Audi</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M7 12h10M12 7v10" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Toyota</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M8 8l8 8M16 8l-8 8" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Nissan</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="8" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="12" y1="4" x2="12" y2="20" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Ford</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 5v14" stroke="currentColor" stroke-width="1.5"/><path d="M7 8l5 4 5-4" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Honda</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg></div>
+          <span class="brand-name">Vauxhall</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M4 12h16" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Volvo</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4 2 7L12 16l-6.5 4 2-7L2 9h7z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Peugeot</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M6 12c0-3.3 2.7-6 6-6" stroke="currentColor" stroke-width="1.5"/><path d="M18 12c0 3.3-2.7 6-6 6" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Volkswagen</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M3 12h18M12 3v18" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Land Rover</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><polygon points="12,2 22,8 22,16 12,22 2,16 2,8" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Renault</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M8 12a4 4 0 018 0" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Hyundai</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2" stroke="currentColor" stroke-width="1.5" fill="none"/><line x1="12" y1="6" x2="12" y2="18" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Fiat</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M7 9h10M7 15h10" stroke="currentColor" stroke-width="1.5"/></svg></div>
+          <span class="brand-name">Kia</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M2 12C2 6.48 6.48 2 12 2s10 4.48 10 10-4.48 10-10 10S2 17.52 2 12z" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 7v10" stroke="currentColor" stroke-width="2"/></svg></div>
+          <span class="brand-name">Mazda</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M4 12l8-8 8 8-8 8z" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Suzuki</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 2C8 6 8 18 12 22" stroke="currentColor" stroke-width="1.5" fill="none"/><path d="M12 2C16 6 16 18 12 22" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">Jaguar</span>
+        </div>
+        <div class="brand-item">
+          <div class="brand-logo"><svg viewBox="0 0 24 24"><path d="M12 2l10 10-10 10L2 12z" stroke="currentColor" stroke-width="1.5" fill="none"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5" fill="none"/></svg></div>
+          <span class="brand-name">MINI</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing">
+    <div class="container">
+      <div class="pricing-grid">
+        <div class="pricing-content reveal-left">
+          <div class="section-label" style="color: var(--navy);">One check. The full picture we can supply.</div>
+          <h2>No fees and no upsell in the middle of checkout.</h2>
+          <p>Everything listed here is in the £28 Complete Check.</p>
+        </div>
+        <div class="pricing-box">
+          <div class="pricing-box-header">
+            <div>
+              <div class="pricing-box-title">Complete Inspection Report</div>
+              <div class="pricing-box-desc">For a private purchase or a dealer appraisal, before you trade, before you transfer.</div>
+            </div>
+            <div class="pricing-amount">
+              <div class="price">£28</div>
+              <div class="per">one-time payment</div>
+            </div>
+          </div>
+          <div class="pricing-features">
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> Vehicle use and specification</div>
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> Accounts and write-off source</div>
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> Theft and finance status</div>
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> MOT and tax status</div>
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> Mileage and keeper history</div>
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> Warranty and options data</div>
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> Colour-coded risk flags</div>
+            <div class="pricing-feature"><span class="pricing-feature-dot"></span> PDF by email</div>
+          </div>
+          <div class="pricing-actions">
+            <a href="#home" class="btn-primary">Buy report</a>
+            <a href="#inspection" class="btn-outline">See what is included</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW TO USE -->
+  <section class="use-section">
+    <div class="container">
+      <div class="use-grid">
+        <div class="use-img-wrap reveal-left">
+          <div class="use-img-placeholder">
+            <svg viewBox="0 0 400 300" fill="none" width="320" xmlns="http://www.w3.org/2000/svg">
+              <rect x="40" y="60" width="320" height="200" rx="12" stroke="rgba(46,204,135,0.3)" stroke-width="1.5" fill="none"/>
+              <rect x="60" y="80" width="120" height="12" rx="2" fill="rgba(46,204,135,0.2)"/>
+              <rect x="60" y="104" width="200" height="8" rx="2" fill="rgba(255,255,255,0.08)"/>
+              <rect x="60" y="120" width="180" height="8" rx="2" fill="rgba(255,255,255,0.06)"/>
+              <rect x="60" y="148" width="100" height="30" rx="6" fill="rgba(46,204,135,0.15)" stroke="rgba(46,204,135,0.3)" stroke-width="1"/>
+              <circle cx="300" cy="180" r="40" stroke="rgba(46,204,135,0.2)" stroke-width="1.5" fill="none"/>
+              <path d="M285 180l10 10 20-20" stroke="rgba(46,204,135,0.5)" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+        </div>
+        <div class="use-content reveal-right">
+          <div class="section-label">How to use it</div>
+          <h2>Read the flags, then decide what the car is worth to you.</h2>
+          <div class="use-steps">
+            <div class="use-step">
+              <div class="use-step-num">01</div>
+              <div>
+                <h3>Match the identity</h3>
+                <p>Colour, fuel and specification should agree with the car in front of you and with the V5C.</p>
+              </div>
+            </div>
+            <div class="use-step">
+              <div class="use-step-num">02</div>
+              <div>
+                <h3>Price the history</h3>
+                <p>A write-off category, outstanding finance or a mileage anomaly changes the registration, or what you should pay.</p>
+              </div>
+            </div>
+            <div class="use-step">
+              <div class="use-step-num">03</div>
+              <div>
+                <h3>Plan the next MOT</h3>
+                <p>Advisories are not failures, but they are what the car may need you to pay for in the first year.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="faq-grid">
+        <div class="faq-left reveal">
+          <div class="section-label">Common Questions</div>
+          <h2>Straight answers before you pay.</h2>
+          <p>Data sources, delivery, and what the Complete Check covers.</p>
+
+          <div class="faq-contact-box">
+            <h3>Ask before you order</h3>
+            <p>Questions about a report, a payment, or the data itself. Replies are typically within one business day.</p>
+            <p><a href="mailto:info@motorinspect.co.uk">info@motorinspect.co.uk</a></p>
+            <p><a href="mailto:support@motorinspect.co.uk">support@motorinspect.co.uk</a></p>
+            <p><a href="tel:02079460321">020 7946 0321</a></p>
+            <a href="pages/contact.html" class="faq-contact-btn">Send a message</a>
+          </div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question">
+              What does a MotorInspect report include?
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Identity, MOT, mileage, finance, theft, write-off categories, keeper history, and specification. Everything is in one colour-coded PDF. The price is £28 and there is nothing behind a paywall once the report is generated.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Where does the data come from?
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">We pull from official and industry records including DVLA, DVSA, finance houses, insurance write-off registers and police markers. We are an independent service and are not affiliated with DVLA or DVSA.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              How long until I receive the report?
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Typical delivery is within about 45 minutes by email. The report is a PDF you can keep, print, or forward. If the sources are slower on a given day, delivery can extend to a couple of hours.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Can I check more than one vehicle?
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Yes. Each check is a separate purchase. There is no account to create. You enter a registration, pay, and receive the report. Repeat as needed.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Is payment and personal data secure?
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">Payments are processed through encrypted, PCI-compliant gateways. We do not store card details. Your personal data is handled in accordance with UK GDPR and our privacy policy.</div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Are you affiliated with DVLA or DVSA?
+              <span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">No. MotorInspect is an independent vehicle data service. We use official records but we are not part of, or endorsed by, DVLA or DVSA.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-banner">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <h2>Check the registration before you agree a price.</h2>
+        <div class="cta-right">
+          <div class="cta-bullets">
+            <span>£28 once</span>
+            <span>PDF by email</span>
+            <span>No subscription</span>
+          </div>
+          <a href="#home" class="btn-primary">Start a vehicle check</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-icon">MI</span>
+            MotorInspect
+          </a>
+          <p>UK vehicle history reports for private buyers and independent dealers. One payment, one readable PDF.</p>
+          <p style="margin-top:8px; font-size:0.8rem;">Independent vehicle data service. Not affiliated with DVLA or DVSA.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <a href="#home">Vehicle check</a>
+          <a href="#inspection">Inspection report</a>
+          <a href="pages/financing.html">Vehicle financing</a>
+          <a href="pages/contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Support</h4>
+          <a href="mailto:info@motorinspect.co.uk">General enquiries</a>
+          <a href="mailto:support@motorinspect.co.uk">Customer support</a>
+          <a href="tel:02079460321">020 7946 0321</a>
+          <a href="pages/contact.html">Live chat</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="mailto:info@motorinspect.co.uk">info@motorinspect.co.uk</a>
+          <a href="mailto:support@motorinspect.co.uk">support@motorinspect.co.uk</a>
+          <a>85 Great Portland Street, First Floor, London, W1W 7LT</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 MotorInspect. All rights reserved.</span>
+        <div class="footer-legal">
+          <a href="pages/privacy.html">Privacy policy</a>
+          <a href="pages/terms.html">Terms and conditions</a>
+        </div>
+      </div>
+      <p style="font-size:0.72rem; color:var(--text-muted); margin-top:16px; text-align:center;">Reports are compiled from official and industry records held at the time of the check.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to top -->
+  <button class="scroll-top" aria-label="Back to top">
+    <svg width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 14V4M4 8l5-5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <script src="js/animations.js"></script>
+</body>
+</html>
